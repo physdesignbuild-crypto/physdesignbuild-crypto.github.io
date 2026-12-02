@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PHYS DESIGN | KL & Selangor 住宅室内设计与装修</title>
+  <meta name="description" content="探索 PHYS DESIGN 在吉隆坡与雪兰莪的住宅设计案例，从空间规划、灯光到定制木作。">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #282923;
+      background: #f8f6f1;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 6%;
+      background: #f8f6f1;
+    }
+    .brand {
+      color: #705a37;
+      font: 24px Georgia, serif;
+      letter-spacing: .08em;
+      text-decoration: none;
+    }
+    header nav a { font-size: 14px; text-underline-offset: 5px; }
+    .hero {
+      min-height: 72vh;
+      display: grid;
+      align-content: end;
+      padding: 7% 6%;
+      color: white;
+      background-color: #48463d;
+      background-image: linear-gradient(0deg, #151711cc, transparent 80%), url("hero.jpg");
+      background-position: center;
+      background-size: cover;
+    }
+    .hero p { margin: 0; }
+    h1, h2, h3 { font-family: Georgia, "Microsoft YaHei", serif; font-weight: 400; }
+    h1 { font-size: clamp(40px, 6vw, 86px); line-height: 1.08; margin: 12px 0; }
+    h2 { font-size: clamp(28px, 4vw, 48px); line-height: 1.2; margin: 0 0 28px; }
+    .projects { max-width: 1440px; margin: auto; padding: 64px 6%; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    article img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+    h3 { font-size: 28px; margin: 14px 0 2px; }
+    article p { margin: 0; color: #5d6057; }
+    .contact { background: #292e28; color: #fff; padding: 56px 6%; }
+    .contact h2 { margin-bottom: 12px; }
+    .button {
+      display: inline-block;
+      background: #f5efe2;
+      color: #282923;
+      padding: 12px 22px;
+      margin-top: 8px;
+      text-decoration: none;
+    }
+    @media (max-width: 680px) {
+      .hero { min-height: 60vh; padding-bottom: 36px; }
+      .grid { grid-template-columns: 1fr; }
+      .projects { padding-block: 42px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#">PHYS DESIGN</a>
+    <nav><a href="#projects">案例 / Projects</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p>Residential Design &amp; Build · KL &amp; Selangor</p>
+      <h1>Homes by PHYS</h1>
+      <p>吉隆坡与雪兰莪 · 住宅室内设计与装修</p>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2>Selected Projects / 精选案例</h2>
+      <div class="grid">
+        <article>
+          <img src="bangsar.jpg" alt="Bangsar Condo 公寓完工实景">
+          <h3>Bangsar Condo</h3>
+          <p>Bangsar · 公寓住宅</p>
+        </article>
+        <article>
+          <img src="ampang.jpg" alt="Ampang Terrace 排屋完工实景">
+          <h3>Ampang Terrace</h3>
+          <p>Ampang · 排屋住宅</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>从你家的平面图聊起</h2>
+      <p>把平面图发给我们，告诉我们房子在哪里，以及你最想改善哪个空间。</p>
+      <a class="button" href="https://wa.me/60172627295">WhatsApp 发平面图 ↗</a>
+    </section>
+  </main>
+</body>
+</html>
